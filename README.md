@@ -25,3 +25,7 @@ If the script fails, it will automatically open a log file. Check the `logs` fol
 
 ## Disclaimer
 This is an unofficial workaround using Android's native freeform windowing mode. It is not Samsung DeX. Some apps may not scale properly.
+
+socials 
+snap: h_8w2
+insta: h_8w25
